@@ -1,4 +1,5 @@
-# Zetaperps
+<img width="1490" height="815" alt="image" src="https://github.com/user-attachments/assets/a6af479d-13f9-4b56-842e-79e3d1abd700" />
+
 
 **Solana Perps AI Agent Protocol** — autonomous agents that monitor funding rates, price momentum, and liquidation clusters across Hyperliquid, dYdX, and Solana DEXes. Signals delivered via REST API and Telegram.
 
