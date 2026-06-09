@@ -1,0 +1,42 @@
+[build-system]
+requires      = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name        = "zetaperps"
+version     = "0.1.0"
+description = "Solana Perps AI Agent Protocol — live signals from funding, momentum & liquidation agents"
+readme      = "README.md"
+license     = { text = "MIT" }
+requires-python = ">=3.11"
+keywords    = ["solana", "perps", "ai", "agent", "defi", "trading", "hyperliquid"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "fastapi>=0.111",
+    "uvicorn[standard]>=0.30",
+    "requests>=2.32",
+    "python-dotenv>=1.0",
+    "aiofiles>=23.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "httpx>=0.27", "ruff>=0.4"]
+
+[project.scripts]
+zetaperps = "api.main:app"
+
+[project.urls]
+Homepage   = "https://github.com/Zetaperps/Zetaperps"
+Repository = "https://github.com/Zetaperps/Zetaperps"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 100
